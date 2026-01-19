@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+
+# Streamlit
+.streamlit/
+
+# Data & Models (建议忽略大数据文件，仅保留目录)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+
+# IDEs
+.idea/
+.vscode/
